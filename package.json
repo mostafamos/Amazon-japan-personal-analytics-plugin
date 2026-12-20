@@ -1,1 +1,13 @@
-{"name":"amazon-personal-analytics","private":true,"type":"module","scripts":{"test":"node build.js && python3 fixture.py > fixture.zip && node test.ts","build":"node build.js"},"engines":{"node":">=24"}}
+{
+  "name": "amazon-personal-analytics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node build.js && python3 fixture.py > fixture.zip && node test.ts",
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "description": "Private ChatGPT Sites app and MCP plugin for Amazon Japan order history, spending and refunds. Import ZIP exports and query your own D1 database with read-only SQL."
+}
