@@ -1,0 +1,13 @@
+dist/
+fixture.zip
+node_modules/
+.env*
+.dev.vars*
+*.zip
+*.csv
+*.tsv
+*.sqlite*
+*.db
+*.jsonl
+.wrangler/
+private-data/

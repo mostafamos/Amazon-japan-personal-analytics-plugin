@@ -1,0 +1,1 @@
+{"name":"amazon-personal-analytics","private":true,"type":"module","scripts":{"test":"node build.js && python3 fixture.py > fixture.zip && node test.ts","build":"node build.js"},"engines":{"node":">=24"}}

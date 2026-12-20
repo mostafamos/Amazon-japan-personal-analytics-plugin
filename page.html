@@ -1,0 +1,17 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Amazon Personal Analytics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:#16332f;font:17px/1.55 system-ui}main{width:min(720px,92%);margin:6vh auto}header{display:flex;align-items:center;gap:12px;font-weight:650}svg{width:36px}h1{font-size:clamp(2rem,6vw,3.5rem);letter-spacing:-.055em;line-height:1.1;margin:.8em 0 .4em}section{padding:clamp(18px,4vw,32px);background:white;border:1px solid #dae1dc;border-radius:20px;margin:22px 0}small{font-weight:600;color:#47605b}button,label{display:inline-block;background:#135844;color:white;padding:13px 20px;border:none;border-radius:10px;font:inherit;cursor:pointer}button:disabled{opacity:.45}input{max-width:100%;font:inherit}p{overflow-wrap:anywhere}#report{white-space:pre-wrap}strong{font-size:1.25rem}a{color:#135844}hr{border:0;border-top:1px solid #dbe2dd;margin:22px 0}
+</style><main><header><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#135844"/><path d="M10 29V20M20 29V10M30 29V15" stroke="#d8fa99" stroke-width="5"/></svg>Amazon Personal Analytics</header>
+<h1>Your purchase history</h1><small>AMAZON JAPAN &nbsp; / &nbsp; JPY &nbsp; / &nbsp; TOKYO</small>
+<section><strong>Saved dataset</strong><p id="summary">Checking your private database…</p><hr>
+<strong>Import an Amazon export</strong><p>Select Amazon Japan order, return or refund ZIPs. Your browser extracts supported CSV, TSV, JSON and JSON Lines records. Selected shopping fields become searchable through ChatGPT. Review the source list before saving.</p>
+<input id="files" aria-label="Amazon ZIP files" type="file" multiple accept=".zip">
+<progress hidden id="bar" style="width:100%"></progress><p id="report" role="status"></p>
+<details><summary>Source tables</summary><p style="white-space:pre-wrap" id="sources"></p></details>
+<p><input id="backup" type="checkbox"> <label for="backup" style="display:inline;padding:0;background:none;color:inherit">Keep full text of the listed CSVs for reprocessing</label></p>
+<p>Optional backups may include addresses and payment details. Only your private dashboard can reopen them. SQL tools can read selected shopping columns only.</p>
+<div id="diagnostics"  style="overflow-wrap:anywhere;margin-bottom:1rem"></div><button disabled id="save">Save dataset</button>
+<p>Saving merges records with your history. Matching event keys update existing rows. Verify coverage before saving.</p></section>
+<p>Amazon sign-in is separate. This Site queries saved data and never stores an Amazon session.</p><p>Need an export? Use <a href="https://www.amazon.co.jp/hz/privacy-central/data-requests/preview.html" rel="noreferrer" target="_blank">Amazon Japan’s data request page</a> in a supported browser. Select your shopping history, then confirm any request directly with Amazon.</p>
+<p>After import, ask ChatGPT “How many items did I buy in 2022?” Results cover saved records only.</p><section><strong>Import history</strong><p id="history"></p><div id="archives" style="display:grid;gap:10px;margin-bottom:20px;overflow-wrap:anywhere"></div><button id="erase">Delete saved data</button></section></main>
+<script type=module src="/import.js"></script></html>
